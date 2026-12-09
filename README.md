@@ -5,6 +5,9 @@ A Laravel application demonstrating OIDC authentication with Scalekit. This is a
 ## Quick Start
 
 ```bash
+git clone https://github.com/scalekit-inc/scalekit-laravel-auth-example.git
+cd scalekit-laravel-auth-example
+
 # 1. Install dependencies
 composer install
 
@@ -27,7 +30,7 @@ The application will be available at [http://localhost:8000](http://localhost:80
 Update the Scalekit settings in your `.env` file:
 
 ```env
-SCALEKIT_ENV_URL=https://your-env.scalekit.io
+SCALEKIT_ENVIRONMENT_URL=https://your-env.scalekit.io
 SCALEKIT_CLIENT_ID=YOUR_CLIENT_ID
 SCALEKIT_CLIENT_SECRET=YOUR_CLIENT_SECRET
 SCALEKIT_REDIRECT_URI=http://localhost:8000/auth/callback
@@ -36,7 +39,7 @@ SCALEKIT_SCOPES="openid profile email offline_access"
 
 | Variable | Description |
 |----------|-------------|
-| `SCALEKIT_ENV_URL` | Your Scalekit environment URL (e.g., `https://mycompany.scalekit.io`) |
+| `SCALEKIT_ENVIRONMENT_URL` | Your Scalekit environment URL (e.g., `https://mycompany.scalekit.io`) |
 | `SCALEKIT_CLIENT_ID` | Your Scalekit application's client ID |
 | `SCALEKIT_CLIENT_SECRET` | Your Scalekit application's client secret |
 | `SCALEKIT_REDIRECT_URI` | Callback URL - must match your Scalekit app configuration |
