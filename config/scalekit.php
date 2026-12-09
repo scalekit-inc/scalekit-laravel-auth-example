@@ -10,7 +10,7 @@ return [
     |
     */
 
-    'env_url' => env('SCALEKIT_ENV_URL', ''),
+    'env_url' => env('SCALEKIT_ENVIRONMENT_URL', ''),
     'client_id' => env('SCALEKIT_CLIENT_ID', ''),
     'client_secret' => env('SCALEKIT_CLIENT_SECRET', ''),
     'redirect_uri' => env('SCALEKIT_REDIRECT_URI', 'http://localhost:8000/auth/callback'),
